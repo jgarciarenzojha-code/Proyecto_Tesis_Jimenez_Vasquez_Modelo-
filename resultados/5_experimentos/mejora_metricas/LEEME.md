@@ -24,7 +24,6 @@ Archivo: `tabla_umbrales_56_original.csv` (script 56).
 | ensemble9_58.json, tabla_umbrales_56_ensemble9.csv, logits_val_semilla* | Ensemble de 9 redes (semillas 42, 43 y 44) | 57, 58 |
 
 ## Resultado descartado
-El **paso 2** de `pasos_1_2_*.json`, `tabla_comparativa_52.csv` y la figura
-`fig_mejora_metricas_calfree_5050.png` agrupan segmentos **con la misma etiqueta**: eso usa la
+El **paso 2** de `pasos_1_2_*.json` agrupa segmentos **con la misma etiqueta**: eso usa la
 etiqueta para formar las ventanas y sobreestima el desempeño. **No se usa**; la versión correcta es
 la del script 55. El **paso 1** de `pasos_1_2_*.json` (umbral de equilibrio por segmento) sí es válido.

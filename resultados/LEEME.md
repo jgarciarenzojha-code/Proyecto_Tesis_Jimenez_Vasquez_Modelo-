@@ -35,10 +35,9 @@ Las métricas de cada CNN en validación y en CalFree están dentro de los archi
 ## 5_experimentos\  →  pruebas complementarias que no cambiaron el modelo final
 | Subcarpeta | Experimento | Resultado |
 |---|---|---|
-| demografia\ | Edad, sexo e IMC (scripts 32 y 33) | ROC-AUC 0,52: no predice |
-| calibracion\ | Calibración personal por sujeto (script 34) | Factibilidad |
+| demografia\ | Auditoría de edad, sexo, peso y talla del dataset (script 32) | Revisión de datos |
 | v4_unificada\ | Una sola red que une las tres (script 39) | 0,727 en validación: descartada |
-| 200_pacientes\ | 200 pacientes más de VitalDB (scripts 42–46) | 0,741 frente a 0,739: sin mejora significativa |
+| 200_pacientes\ | 200 pacientes más de VitalDB (scripts 44–46) | 0,741 frente a 0,739: sin mejora significativa |
 
 Las rutas de todos los scripts ya apuntan a estas carpetas (25-nov-2026).
 La carpeta auditoria_ecg_40\ la creó un script aparte (40_extraer_muestra_ecg_auditoria.py, en la carpeta principal).

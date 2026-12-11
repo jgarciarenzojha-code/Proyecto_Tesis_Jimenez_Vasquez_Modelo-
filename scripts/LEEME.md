@@ -70,11 +70,9 @@ Sirven como historial del desarrollo; **no forman parte del modelo final**.
 | 41_comparar_ensemble_vs_cnn_calfree | Ensemble frente a cada CNN en CalFree (Tabla VI); usa los resultados del 36, sin reentrenar. |
 | 47_analisis_por_severidad | Análisis por severidad (grado 1 y grado ≥ 2, ESC 2024) en validación y CalFree; usa las predicciones del 35 y el 36. |
 
-## 6_experimentos_complementarios: pruebas que no mejoraron el modelo
+## 6_experimentos_complementarios: red única V4 (no mejoró el modelo)
 | Script | Qué hace |
 |---|---|
-| 33_modelo_a_demografico | Modelo solo con edad, sexo e IMC (ROC-AUC 0,52). |
-| 34_experimento_calibracion | Experimento de calibración personal por sujeto. |
 | 39_entrenar_cnn_v4_unificada | Una sola red unificada V4 (0,727 en validación; descartada). |
 
 ## 7_app_web: pasar el modelo a la aplicación web
@@ -107,7 +105,6 @@ Copia de la organización anterior (todos en una sola carpeta):
 | 49_umbral_equilibrio_y_agregacion | Pasos 1 y 2: umbral de equilibrio y promedio de 3, 5 o 10 segmentos del mismo sujeto (elegidos en validación) |
 | 50_entrenar_rus | Pasos 3 y 4: reentrena las 3 CNN con submuestreo 50/50, 60/40 y 70/30, con y sin zona gris |
 | 51_seleccion_rus_validacion | Elige en validación la mejor configuración y calcula sus probabilidades en CalFree |
-| 52_tabla_comparativa | Tabla final y figura (CalFree 50/50) |
 | 53_rasgos_ecg_y_logits | Calcula FC, SDNN y RMSSD por segmento y reúne los logits de las CNN originales y RUS (validación y CalFree) |
 | 54_combinaciones_validacion | Técnicas B (ensemble ampliado) y C (rasgos del ECG), ajustadas en validación con 5 pliegues por sujeto |
 | 55_agregacion_sin_etiqueta | Técnica A corregida: ventanas al azar del mismo sujeto sin mirar la etiqueta (etiqueta por presión media) |
