@@ -86,6 +86,7 @@ Sirven como historial del desarrollo; **no forman parte del modelo final**.
 | Script | Qué hace |
 |---|---|
 | 40_figuras_formato_paf | Figuras 6, 7 y 8 en formato PAF (300 dpi, coma decimal). |
+| 48_figura_segmentos_ecg | Figura con un segmento ECG positivo y uno negativo de entrenamiento (original y z-score), 300 dpi. |
 
 ---
 Copia de la organización anterior (todos en una sola carpeta):
@@ -98,3 +99,18 @@ Copia de la organización anterior (todos en una sola carpeta):
 | 46_ensemble_ampliado_validacion | Compara el ensemble ampliado con el actual en validación (0,741 frente a 0,739; no significativo). |
 
 (Los datos nuevos se preparan con 2_preparacion_de_datos/44_preparar_sujetos_nuevos.)
+
+## 10_mejora_metricas: técnicas para mejorar las métricas (dic-2026)
+| Script | Qué hace |
+|---|---|
+| metricas_util.py | Funciones comunes: 7 métricas, umbral de equilibrio, evaluación 50/50 (100 repeticiones) y agregación de segmentos |
+| 49_umbral_equilibrio_y_agregacion | Pasos 1 y 2: umbral de equilibrio y promedio de 3, 5 o 10 segmentos del mismo sujeto (elegidos en validación) |
+| 50_entrenar_rus | Pasos 3 y 4: reentrena las 3 CNN con submuestreo 50/50, 60/40 y 70/30, con y sin zona gris |
+| 51_seleccion_rus_validacion | Elige en validación la mejor configuración y calcula sus probabilidades en CalFree |
+| 52_tabla_comparativa | Tabla final y figura (CalFree 50/50) |
+| 53_rasgos_ecg_y_logits | Calcula FC, SDNN y RMSSD por segmento y reúne los logits de las CNN originales y RUS (validación y CalFree) |
+| 54_combinaciones_validacion | Técnicas B (ensemble ampliado) y C (rasgos del ECG), ajustadas en validación con 5 pliegues por sujeto |
+| 55_agregacion_sin_etiqueta | Técnica A corregida: ventanas al azar del mismo sujeto sin mirar la etiqueta (etiqueta por presión media) |
+| 56_tabla_umbrales | Tabla de umbrales (sens. 0,65–0,80, equilibrio, Youden, 0,3039) en validación, CalFree original y 50/50 |
+| 57_entrenar_semillas | Entrena las 3 CNN con las semillas 43 y 44 (misma configuración que el modelo original) |
+| 58_ensemble_9_redes | Ensemble de 9 redes (semillas 42, 43 y 44) evaluado por segmento |

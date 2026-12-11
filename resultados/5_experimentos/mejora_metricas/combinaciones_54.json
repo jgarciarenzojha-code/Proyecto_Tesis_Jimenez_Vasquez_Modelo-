@@ -1,0 +1,7 @@
+{
+  "original": 0.7387622290598518,
+  "B_ensemble_ampliado": 0.7332521850670982,
+  "C_rasgos_ecg_lr": 0.7375376772647788,
+  "C_rasgos_ecg_gb": 0.7159511952092517,
+  "BC_logits_y_rasgos_gb": 0.7163398984605015
+}

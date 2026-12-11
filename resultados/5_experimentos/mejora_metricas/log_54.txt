@@ -1,0 +1,9 @@
+==============================================================================
+PUNTO 54 - COMBINACIONES (AUC de validación fuera de pliegue)
+==============================================================================
+  Original (referencia): AUC validación 0.7388
+  B_ensemble_ampliado      AUC validación (fuera de pliegue) 0.7333
+  C_rasgos_ecg_lr          AUC validación (fuera de pliegue) 0.7375
+  C_rasgos_ecg_gb          AUC validación (fuera de pliegue) 0.7160
+  BC_logits_y_rasgos_gb    AUC validación (fuera de pliegue) 0.7163
+CalFree no se usó para ajustar nada; sus probabilidades quedan guardadas para la evaluación final.

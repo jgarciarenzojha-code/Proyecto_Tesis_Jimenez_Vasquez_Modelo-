@@ -1,0 +1,54 @@
+Datos cargados en 73 s | train 372,240 | validación 93,240
+
+=== semilla 43: 372,240 segmentos de entrenamiento (pos_weight) ===
+[semilla43_v2] época  1 (1.3 min) | pérdida 1.0704 | AUC val 0.6923 <- mejor
+[semilla43_v2] época  2 (1.3 min) | pérdida 0.9425 | AUC val 0.7077 <- mejor
+[semilla43_v2] época  3 (1.4 min) | pérdida 0.8390 | AUC val 0.7158 <- mejor
+[semilla43_v2] época  4 (1.4 min) | pérdida 0.7536 | AUC val 0.6985
+[semilla43_v2] época  5 (1.4 min) | pérdida 0.6880 | AUC val 0.7076
+[semilla43_v2] época  6 (1.4 min) | pérdida 0.6352 | AUC val 0.7069
+[semilla43_v2] época  7 (1.4 min) | pérdida 0.5306 | AUC val 0.7094
+[semilla43_v2] MEJOR AUC validación 0.7158
+[semilla43_v3] época  1 (3.4 min) | pérdida 1.0749 | AUC val 0.7085 <- mejor
+[semilla43_v3] época  2 (3.5 min) | pérdida 0.9440 | AUC val 0.7113 <- mejor
+[semilla43_v3] época  3 (3.5 min) | pérdida 0.8460 | AUC val 0.7167 <- mejor
+[semilla43_v3] época  4 (3.5 min) | pérdida 0.7668 | AUC val 0.7143
+[semilla43_v3] época  5 (3.5 min) | pérdida 0.7018 | AUC val 0.7071
+[semilla43_v3] época  6 (3.5 min) | pérdida 0.6460 | AUC val 0.6987
+[semilla43_v3] época  7 (3.5 min) | pérdida 0.5374 | AUC val 0.7174 <- mejor
+[semilla43_v3] época  8 (3.5 min) | pérdida 0.4927 | AUC val 0.6993
+[semilla43_v3] época  9 (3.5 min) | pérdida 0.4584 | AUC val 0.7148
+[semilla43_v3] época 10 (3.5 min) | pérdida 0.4277 | AUC val 0.6926
+[semilla43_v3] época 11 (3.5 min) | pérdida 0.3508 | AUC val 0.6857
+[semilla43_v3] MEJOR AUC validación 0.7174
+[semilla43_multitarea] época  1 (1.5 min) | pérdida 1.1716 | AUC val 0.7068 <- mejor
+[semilla43_multitarea] época  2 (1.5 min) | pérdida 1.0415 | AUC val 0.7011
+[semilla43_multitarea] época  3 (1.5 min) | pérdida 0.9276 | AUC val 0.7256 <- mejor
+[semilla43_multitarea] época  4 (1.5 min) | pérdida 0.8376 | AUC val 0.7344 <- mejor
+[semilla43_multitarea] época  5 (1.5 min) | pérdida 0.7661 | AUC val 0.7228
+[semilla43_multitarea] época  6 (1.5 min) | pérdida 0.7076 | AUC val 0.7139
+[semilla43_multitarea] época  7 (1.5 min) | pérdida 0.6607 | AUC val 0.7261
+[semilla43_multitarea] época  8 (1.5 min) | pérdida 0.5551 | AUC val 0.7082
+[semilla43_multitarea] MEJOR AUC validación 0.7344
+
+=== semilla 44: 372,240 segmentos de entrenamiento (pos_weight) ===
+[semilla44_v2] época  1 (1.4 min) | pérdida 1.0694 | AUC val 0.7175 <- mejor
+[semilla44_v2] época  2 (1.4 min) | pérdida 0.9492 | AUC val 0.6825
+[semilla44_v2] época  3 (1.4 min) | pérdida 0.8489 | AUC val 0.7059
+[semilla44_v2] época  4 (1.4 min) | pérdida 0.7594 | AUC val 0.6857
+[semilla44_v2] época  5 (1.4 min) | pérdida 0.6403 | AUC val 0.6926
+[semilla44_v2] MEJOR AUC validación 0.7175
+[semilla44_v3] época  1 (3.4 min) | pérdida 1.0776 | AUC val 0.7241 <- mejor
+[semilla44_v3] época  2 (3.4 min) | pérdida 0.9393 | AUC val 0.7036
+[semilla44_v3] época  3 (3.4 min) | pérdida 0.8432 | AUC val 0.7216
+[semilla44_v3] época  4 (3.4 min) | pérdida 0.7639 | AUC val 0.7068
+[semilla44_v3] época  5 (3.4 min) | pérdida 0.6523 | AUC val 0.7098
+[semilla44_v3] MEJOR AUC validación 0.7241
+[semilla44_multitarea] época  1 (1.5 min) | pérdida 1.1618 | AUC val 0.7181 <- mejor
+[semilla44_multitarea] época  2 (1.5 min) | pérdida 1.0271 | AUC val 0.7064
+[semilla44_multitarea] época  3 (1.5 min) | pérdida 0.9077 | AUC val 0.7110
+[semilla44_multitarea] época  4 (1.5 min) | pérdida 0.8136 | AUC val 0.6917
+[semilla44_multitarea] época  5 (1.5 min) | pérdida 0.6879 | AUC val 0.7032
+[semilla44_multitarea] MEJOR AUC validación 0.7181
+
+FIN. CalFree NO fue utilizado. El modelo actual de la web no se modificó.

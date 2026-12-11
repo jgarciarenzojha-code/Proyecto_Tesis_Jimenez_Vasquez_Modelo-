@@ -1,0 +1,23 @@
+==============================================================================
+PUNTO 49 - PASOS 1 Y 2 | modelo: rus50
+==============================================================================
+
+PASO 1 · umbral de equilibrio (elegido en validación) = 0.5499
+  Validación original    exact 0.681 | preci 0.202 | sensi 0.681 | espec 0.681 | f1 0.311 | roc_a 0.741 | ap 0.279
+  Validación 50/50       exact 0.681 | preci 0.681 | sensi 0.681 | espec 0.681 | f1 0.681 | roc_a 0.741 | ap 0.735
+  CalFree original       exact 0.685 | preci 0.174 | sensi 0.526 | espec 0.704 | f1 0.262 | roc_a 0.662 | ap 0.219
+  CalFree 50/50          exact 0.615 | preci 0.640 | sensi 0.526 | espec 0.704 | f1 0.578 | roc_a 0.662 | ap 0.660
+
+PASO 2 · agregación de segmentos (selección en validación)
+  k =  3 (30 s): AUC validación 0.7710 | ventanas 30,940 (positivas 3,224)
+  k =  5 (50 s): AUC validación 0.7778 | ventanas 18,482 (positivas 1,895)
+  k = 10 (100 s): AUC validación 0.7841 | ventanas 9,135 (positivas 900)
+  Elegido en validación: k = 10 (100 s) · umbral de equilibrio = 0.5439
+  CalFree: 5,655 ventanas (567 positivas)
+  Validación original    exact 0.733 | preci 0.230 | sensi 0.731 | espec 0.733 | f1 0.350 | roc_a 0.784 | ap 0.345
+  Validación 50/50       exact 0.732 | preci 0.732 | sensi 0.731 | espec 0.732 | f1 0.732 | roc_a 0.784 | ap 0.786
+  CalFree original       exact 0.729 | preci 0.196 | sensi 0.547 | espec 0.750 | f1 0.288 | roc_a 0.687 | ap 0.254
+  CalFree 50/50          exact 0.648 | preci 0.685 | sensi 0.547 | espec 0.748 | f1 0.608 | roc_a 0.687 | ap 0.692
+
+Guardado: E:\Tesis_PulseDB\resultados\5_experimentos\mejora_metricas\pasos_1_2_rus50.json
+No se modificó ningún modelo ni resultado anterior.

@@ -1,0 +1,68 @@
+{
+  "elegidas": {
+    "paso3": "rus50",
+    "paso4": "rus50_szg"
+  },
+  "tabla": [
+    {
+      "config": "original",
+      "paso": "-",
+      "roc_auc_val": 0.7387622284525419,
+      "ap_val": 0.29774077245842434
+    },
+    {
+      "config": "rus50",
+      "paso": "paso3",
+      "roc_auc_val": 0.7408369455155934,
+      "ap_val": 0.27936617827509325,
+      "auc_val_v2": 0.7273734243927032,
+      "auc_val_v3": 0.7219898484405126,
+      "auc_val_multitarea": 0.7255226340376244
+    },
+    {
+      "config": "rus60",
+      "paso": "paso3",
+      "roc_auc_val": 0.7244413059639254,
+      "ap_val": 0.26677676605561007,
+      "auc_val_v2": 0.7073904415568751,
+      "auc_val_v3": 0.7157991418088885,
+      "auc_val_multitarea": 0.7132291507490736
+    },
+    {
+      "config": "rus70",
+      "paso": "paso3",
+      "roc_auc_val": 0.7360642492554235,
+      "ap_val": 0.28523476660386915,
+      "auc_val_v2": 0.7306608719631515,
+      "auc_val_v3": 0.7128858985725572,
+      "auc_val_multitarea": 0.7246704743638546
+    },
+    {
+      "config": "rus50_szg",
+      "paso": "paso4",
+      "roc_auc_val": 0.7357101371628412,
+      "ap_val": 0.2857949126206326,
+      "auc_val_v2": 0.7022132544166639,
+      "auc_val_v3": 0.7070368942625225,
+      "auc_val_multitarea": 0.7242835146993974
+    },
+    {
+      "config": "rus60_szg",
+      "paso": "paso4",
+      "roc_auc_val": 0.7334318158038133,
+      "ap_val": 0.28802446946518895,
+      "auc_val_v2": 0.7163700653663704,
+      "auc_val_v3": 0.7134790612121568,
+      "auc_val_multitarea": 0.7181097623389295
+    },
+    {
+      "config": "rus70_szg",
+      "paso": "paso4",
+      "roc_auc_val": 0.7321105444375084,
+      "ap_val": 0.2727478862576302,
+      "auc_val_v2": 0.7206537034468521,
+      "auc_val_v3": 0.7147611258643697,
+      "auc_val_multitarea": 0.7202388038820183
+    }
+  ]
+}

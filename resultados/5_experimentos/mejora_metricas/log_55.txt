@@ -1,0 +1,58 @@
+
+Original (CNN-Ensemble)
+   k =     1: AUC val 0.7388 | ventanas 93,240 (positivas 9,876)
+   k =    10: AUC val 0.8211 | ventanas 9,324 (positivas 326)
+   k =    20: AUC val 0.8577 | ventanas 4,662 (positivas 152)
+   k =    30: AUC val 0.8766 | ventanas 3,108 (positivas 91)  [< 100 positivas: no elegible]
+   k = todos: AUC val 0.8914 | ventanas 259 (positivas 8)  [< 100 positivas: no elegible]
+   Elegido en validación: k = 20 · umbral 0.5162 · CalFree 2,880 ventanas (91 positivas)
+   Validación        exact 0.760 | preci 0.097 | sensi 0.763 | espec 0.760 | f1 0.172 | roc_a 0.858 | ap 0.247
+   CalFree original  exact 0.761 | preci 0.063 | sensi 0.473 | espec 0.771 | f1 0.111 | roc_a 0.679 | ap 0.057
+   CalFree 50/50     exact 0.619 | preci 0.671 | sensi 0.473 | espec 0.766 | f1 0.554 | roc_a 0.675 | ap 0.645
+
+B · Ensemble ampliado
+   k =     1: AUC val 0.7333 | ventanas 93,240 (positivas 9,876)
+   k =    10: AUC val 0.8035 | ventanas 9,324 (positivas 326)
+   k =    20: AUC val 0.8334 | ventanas 4,662 (positivas 152)
+   k =    30: AUC val 0.8483 | ventanas 3,108 (positivas 91)  [< 100 positivas: no elegible]
+   k = todos: AUC val 0.8755 | ventanas 259 (positivas 8)  [< 100 positivas: no elegible]
+   Elegido en validación: k = 20 · umbral 0.1381 · CalFree 2,880 ventanas (91 positivas)
+   Validación        exact 0.761 | preci 0.097 | sensi 0.763 | espec 0.761 | f1 0.172 | roc_a 0.833 | ap 0.114
+   CalFree original  exact 0.766 | preci 0.054 | sensi 0.385 | espec 0.778 | f1 0.094 | roc_a 0.628 | ap 0.045
+   CalFree 50/50     exact 0.580 | preci 0.635 | sensi 0.385 | espec 0.776 | f1 0.479 | roc_a 0.626 | ap 0.577
+
+C · Rasgos ECG (LR)
+   k =     1: AUC val 0.7375 | ventanas 93,240 (positivas 9,876)
+   k =    10: AUC val 0.8234 | ventanas 9,324 (positivas 326)
+   k =    20: AUC val 0.8585 | ventanas 4,662 (positivas 152)
+   k =    30: AUC val 0.8788 | ventanas 3,108 (positivas 91)  [< 100 positivas: no elegible]
+   k = todos: AUC val 0.9004 | ventanas 259 (positivas 8)  [< 100 positivas: no elegible]
+   Elegido en validación: k = 20 · umbral 0.1416 · CalFree 2,880 ventanas (91 positivas)
+   Validación        exact 0.780 | preci 0.107 | sensi 0.783 | espec 0.780 | f1 0.189 | roc_a 0.858 | ap 0.211
+   CalFree original  exact 0.766 | preci 0.051 | sensi 0.363 | espec 0.779 | f1 0.089 | roc_a 0.656 | ap 0.049
+   CalFree 50/50     exact 0.570 | preci 0.622 | sensi 0.363 | espec 0.777 | f1 0.458 | roc_a 0.652 | ap 0.608
+
+C · Rasgos ECG (GB)
+   k =     1: AUC val 0.7160 | ventanas 93,240 (positivas 9,876)
+   k =    10: AUC val 0.8033 | ventanas 9,324 (positivas 326)
+   k =    20: AUC val 0.8383 | ventanas 4,662 (positivas 152)
+   k =    30: AUC val 0.8665 | ventanas 3,108 (positivas 91)  [< 100 positivas: no elegible]
+   k = todos: AUC val 0.9014 | ventanas 259 (positivas 8)  [< 100 positivas: no elegible]
+   Elegido en validación: k = 20 · umbral 0.1354 · CalFree 2,880 ventanas (91 positivas)
+   Validación        exact 0.772 | preci 0.102 | sensi 0.770 | espec 0.772 | f1 0.180 | roc_a 0.838 | ap 0.126
+   CalFree original  exact 0.753 | preci 0.049 | sensi 0.374 | espec 0.766 | f1 0.087 | roc_a 0.568 | ap 0.042
+   CalFree 50/50     exact 0.569 | preci 0.616 | sensi 0.374 | espec 0.764 | f1 0.465 | roc_a 0.566 | ap 0.567
+
+B+C (GB)
+   k =     1: AUC val 0.7163 | ventanas 93,240 (positivas 9,876)
+   k =    10: AUC val 0.8233 | ventanas 9,324 (positivas 326)
+   k =    20: AUC val 0.8538 | ventanas 4,662 (positivas 152)
+   k =    30: AUC val 0.8919 | ventanas 3,108 (positivas 91)  [< 100 positivas: no elegible]
+   k = todos: AUC val 0.9283 | ventanas 259 (positivas 8)  [< 100 positivas: no elegible]
+   Elegido en validación: k = 20 · umbral 0.1367 · CalFree 2,880 ventanas (91 positivas)
+   Validación        exact 0.790 | preci 0.112 | sensi 0.789 | espec 0.790 | f1 0.197 | roc_a 0.854 | ap 0.169
+   CalFree original  exact 0.762 | preci 0.049 | sensi 0.352 | espec 0.776 | f1 0.085 | roc_a 0.590 | ap 0.040
+   CalFree 50/50     exact 0.563 | preci 0.612 | sensi 0.352 | espec 0.774 | f1 0.446 | roc_a 0.588 | ap 0.558
+
+TÉCNICA ELEGIDA SOLO CON VALIDACIÓN (mayor AUC agregado): C · Rasgos ECG (LR) con k = 20
+Figura: E:\Tesis_PulseDB\figuras\paf\fig_agregacion_sin_etiqueta_calfree_5050.png

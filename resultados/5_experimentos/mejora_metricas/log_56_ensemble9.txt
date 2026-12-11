@@ -1,0 +1,18 @@
+ umbral                           regla         conjunto  exactitud  precision  sensibilidad  especificidad    f1  roc_auc    ap  todas_>=60  todas_>=70
+  0.325 Sensibilidad 0.80 en validación       Validación      0.576      0.174         0.800          0.550 0.286    0.750 0.308       False       False
+  0.325 Sensibilidad 0.80 en validación CalFree original      0.577      0.159         0.694          0.563 0.259    0.676 0.230       False       False
+  0.325 Sensibilidad 0.80 en validación    CalFree 50/50      0.629      0.614         0.694          0.564 0.652    0.676 0.673       False       False
+  0.383 Sensibilidad 0.75 en validación       Validación      0.629      0.187         0.750          0.614 0.300    0.750 0.308       False       False
+  0.383 Sensibilidad 0.75 en validación CalFree original      0.625      0.166         0.630          0.625 0.263    0.676 0.230       False       False
+  0.383 Sensibilidad 0.75 en validación    CalFree 50/50      0.628      0.627         0.630          0.625 0.629    0.676 0.673        True       False
+  0.436 Sensibilidad 0.70 en validación       Validación      0.674      0.201         0.700          0.671 0.313    0.750 0.308       False       False
+  0.436 Sensibilidad 0.70 en validación CalFree original      0.668      0.173         0.565          0.680 0.265    0.676 0.230       False       False
+  0.436 Sensibilidad 0.70 en validación    CalFree 50/50      0.623      0.639         0.565          0.681 0.600    0.676 0.673       False       False
+  0.450     Equilibrio (sens. ≈ espec.)       Validación      0.685      0.204         0.684          0.685 0.315    0.750 0.308       False       False
+  0.450     Equilibrio (sens. ≈ espec.) CalFree original      0.678      0.175         0.547          0.693 0.265    0.676 0.230       False       False
+  0.450     Equilibrio (sens. ≈ espec.)    CalFree 50/50      0.620      0.641         0.547          0.694 0.590    0.676 0.673       False       False
+  0.485 Sensibilidad 0.65 en validación       Validación      0.713      0.216         0.650          0.721 0.324    0.750 0.308       False       False
+  0.485 Sensibilidad 0.65 en validación CalFree original      0.704      0.180         0.504          0.728 0.266    0.676 0.230       False       False
+  0.485 Sensibilidad 0.65 en validación    CalFree 50/50      0.616      0.650         0.504          0.729 0.568    0.676 0.673       False       False
+
+Guardado: E:\Tesis_PulseDB\resultados\5_experimentos\mejora_metricas\tabla_umbrales_56_ensemble9.csv

@@ -1,0 +1,4 @@
+Señales leídas en 85 s | validación 93,240 | CalFree 57,600
+Rasgos ECG en 28 s | segmentos sin rasgos: validación 3.6%, CalFree 3.9%
+FC media validación: 72.6 lpm (mediana)
+Guardado datos_53.npz. No se modificó ningún modelo ni resultado anterior.

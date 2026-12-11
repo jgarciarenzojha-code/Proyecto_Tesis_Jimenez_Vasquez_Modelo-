@@ -1,0 +1,176 @@
+Datos cargados en 95 s | train 372,240 | validación 93,240
+
+=== rus50: 78,340 segmentos de entrenamiento | positivos 39,170 (50.0%) | negativos 39,170 ===
+[rus50_v2] época  1 (0.4 min) | pérdida 0.6112 | AUC val 0.7084 <- mejor
+[rus50_v2] época  2 (0.3 min) | pérdida 0.5578 | AUC val 0.7274 <- mejor
+[rus50_v2] época  3 (0.3 min) | pérdida 0.5200 | AUC val 0.6922
+[rus50_v2] época  4 (0.3 min) | pérdida 0.4904 | AUC val 0.6991
+[rus50_v2] época  5 (0.3 min) | pérdida 0.4572 | AUC val 0.6937
+[rus50_v2] época  6 (0.3 min) | pérdida 0.4078 | AUC val 0.6882
+[rus50_v2] MEJOR AUC validación 0.7274
+[rus50_v3] época  1 (0.8 min) | pérdida 0.6145 | AUC val 0.7093 <- mejor
+[rus50_v3] época  2 (0.8 min) | pérdida 0.5538 | AUC val 0.7220 <- mejor
+[rus50_v3] época  3 (0.8 min) | pérdida 0.5175 | AUC val 0.7020
+[rus50_v3] época  4 (0.9 min) | pérdida 0.4849 | AUC val 0.7093
+[rus50_v3] época  5 (0.9 min) | pérdida 0.4559 | AUC val 0.7143
+[rus50_v3] época  6 (0.8 min) | pérdida 0.4035 | AUC val 0.7031
+[rus50_v3] MEJOR AUC validación 0.7220
+[rus50_multitarea] época  1 (0.4 min) | pérdida 0.6992 | AUC val 0.7095 <- mejor
+[rus50_multitarea] época  2 (0.4 min) | pérdida 0.6340 | AUC val 0.7068
+[rus50_multitarea] época  3 (0.4 min) | pérdida 0.5864 | AUC val 0.7002
+[rus50_multitarea] época  4 (0.4 min) | pérdida 0.5432 | AUC val 0.7094
+[rus50_multitarea] época  5 (0.4 min) | pérdida 0.4797 | AUC val 0.7255 <- mejor
+[rus50_multitarea] época  6 (0.4 min) | pérdida 0.4460 | AUC val 0.6901
+[rus50_multitarea] época  7 (0.4 min) | pérdida 0.4192 | AUC val 0.6959
+[rus50_multitarea] época  8 (0.4 min) | pérdida 0.3967 | AUC val 0.6984
+[rus50_multitarea] época  9 (0.4 min) | pérdida 0.3469 | AUC val 0.7077
+[rus50_multitarea] MEJOR AUC validación 0.7255
+
+=== rus60: 97,925 segmentos de entrenamiento | positivos 39,170 (40.0%) | negativos 58,755 ===
+[rus60_v2] época  1 (0.4 min) | pérdida 0.5936 | AUC val 0.7062 <- mejor
+[rus60_v2] época  2 (0.4 min) | pérdida 0.5368 | AUC val 0.6971
+[rus60_v2] época  3 (0.4 min) | pérdida 0.4971 | AUC val 0.7046
+[rus60_v2] época  4 (0.4 min) | pérdida 0.4624 | AUC val 0.7074 <- mejor
+[rus60_v2] época  5 (0.4 min) | pérdida 0.4296 | AUC val 0.6830
+[rus60_v2] época  6 (0.4 min) | pérdida 0.4005 | AUC val 0.7023
+[rus60_v2] época  7 (0.4 min) | pérdida 0.3750 | AUC val 0.6947
+[rus60_v2] época  8 (0.4 min) | pérdida 0.3211 | AUC val 0.6858
+[rus60_v2] MEJOR AUC validación 0.7074
+[rus60_v3] época  1 (1.0 min) | pérdida 0.5934 | AUC val 0.6979 <- mejor
+[rus60_v3] época  2 (1.0 min) | pérdida 0.5356 | AUC val 0.6948
+[rus60_v3] época  3 (1.0 min) | pérdida 0.4941 | AUC val 0.7158 <- mejor
+[rus60_v3] época  4 (1.0 min) | pérdida 0.4589 | AUC val 0.6879
+[rus60_v3] época  5 (1.0 min) | pérdida 0.4265 | AUC val 0.6940
+[rus60_v3] época  6 (1.0 min) | pérdida 0.3992 | AUC val 0.6952
+[rus60_v3] época  7 (1.0 min) | pérdida 0.3461 | AUC val 0.6960
+[rus60_v3] MEJOR AUC validación 0.7158
+[rus60_multitarea] época  1 (0.4 min) | pérdida 0.6808 | AUC val 0.7063 <- mejor
+[rus60_multitarea] época  2 (0.5 min) | pérdida 0.6149 | AUC val 0.6998
+[rus60_multitarea] época  3 (0.4 min) | pérdida 0.5640 | AUC val 0.7132 <- mejor
+[rus60_multitarea] época  4 (0.4 min) | pérdida 0.5225 | AUC val 0.7083
+[rus60_multitarea] época  5 (0.4 min) | pérdida 0.4846 | AUC val 0.7123
+[rus60_multitarea] época  6 (0.4 min) | pérdida 0.4510 | AUC val 0.6917
+[rus60_multitarea] época  7 (0.4 min) | pérdida 0.3924 | AUC val 0.6989
+[rus60_multitarea] MEJOR AUC validación 0.7132
+
+=== rus70: 130,567 segmentos de entrenamiento | positivos 39,170 (30.0%) | negativos 91,397 ===
+[rus70_v2] época  1 (0.5 min) | pérdida 0.5368 | AUC val 0.7307 <- mejor
+[rus70_v2] época  2 (0.5 min) | pérdida 0.4799 | AUC val 0.7169
+[rus70_v2] época  3 (0.5 min) | pérdida 0.4365 | AUC val 0.7036
+[rus70_v2] época  4 (0.5 min) | pérdida 0.4008 | AUC val 0.7073
+[rus70_v2] época  5 (0.5 min) | pérdida 0.3481 | AUC val 0.7091
+[rus70_v2] MEJOR AUC validación 0.7307
+[rus70_v3] época  1 (1.3 min) | pérdida 0.5376 | AUC val 0.6995 <- mejor
+[rus70_v3] época  2 (1.3 min) | pérdida 0.4787 | AUC val 0.7048 <- mejor
+[rus70_v3] época  3 (1.3 min) | pérdida 0.4389 | AUC val 0.7067 <- mejor
+[rus70_v3] época  4 (1.3 min) | pérdida 0.4030 | AUC val 0.7129 <- mejor
+[rus70_v3] época  5 (1.3 min) | pérdida 0.3732 | AUC val 0.7093
+[rus70_v3] época  6 (1.3 min) | pérdida 0.3462 | AUC val 0.6921
+[rus70_v3] época  7 (1.3 min) | pérdida 0.3219 | AUC val 0.7106
+[rus70_v3] época  8 (1.3 min) | pérdida 0.2732 | AUC val 0.6999
+[rus70_v3] MEJOR AUC validación 0.7129
+[rus70_multitarea] época  1 (0.6 min) | pérdida 0.6237 | AUC val 0.7247 <- mejor
+[rus70_multitarea] época  2 (0.6 min) | pérdida 0.5484 | AUC val 0.7116
+[rus70_multitarea] época  3 (0.6 min) | pérdida 0.4968 | AUC val 0.7199
+[rus70_multitarea] época  4 (0.6 min) | pérdida 0.4525 | AUC val 0.7105
+[rus70_multitarea] época  5 (0.6 min) | pérdida 0.3905 | AUC val 0.7130
+[rus70_multitarea] MEJOR AUC validación 0.7247
+
+=== rus50_szg: 37,256 segmentos de entrenamiento | positivos 18,628 (50.0%) | negativos 18,628 ===
+[rus50_szg_v2] época  1 (0.2 min) | pérdida 0.6002 | AUC val 0.7022 <- mejor
+[rus50_szg_v2] época  2 (0.2 min) | pérdida 0.5318 | AUC val 0.6783
+[rus50_szg_v2] época  3 (0.2 min) | pérdida 0.4970 | AUC val 0.6961
+[rus50_szg_v2] época  4 (0.2 min) | pérdida 0.4620 | AUC val 0.6957
+[rus50_szg_v2] época  5 (0.2 min) | pérdida 0.4012 | AUC val 0.6949
+[rus50_szg_v2] MEJOR AUC validación 0.7022
+[rus50_szg_v3] época  1 (0.5 min) | pérdida 0.6045 | AUC val 0.7070 <- mejor
+[rus50_szg_v3] época  2 (0.5 min) | pérdida 0.5376 | AUC val 0.6948
+[rus50_szg_v3] época  3 (0.5 min) | pérdida 0.5044 | AUC val 0.7013
+[rus50_szg_v3] época  4 (0.5 min) | pérdida 0.4698 | AUC val 0.6921
+[rus50_szg_v3] época  5 (0.5 min) | pérdida 0.4091 | AUC val 0.6967
+[rus50_szg_v3] MEJOR AUC validación 0.7070
+[rus50_szg_multitarea] época  1 (0.2 min) | pérdida 0.6937 | AUC val 0.6980 <- mejor
+[rus50_szg_multitarea] época  2 (0.2 min) | pérdida 0.6173 | AUC val 0.6776
+[rus50_szg_multitarea] época  3 (0.2 min) | pérdida 0.5765 | AUC val 0.6831
+[rus50_szg_multitarea] época  4 (0.2 min) | pérdida 0.5370 | AUC val 0.6930
+[rus50_szg_multitarea] época  5 (0.2 min) | pérdida 0.4671 | AUC val 0.7019 <- mejor
+[rus50_szg_multitarea] época  6 (0.2 min) | pérdida 0.4362 | AUC val 0.7243 <- mejor
+[rus50_szg_multitarea] época  7 (0.2 min) | pérdida 0.4049 | AUC val 0.7216
+[rus50_szg_multitarea] época  8 (0.2 min) | pérdida 0.3748 | AUC val 0.6866
+[rus50_szg_multitarea] época  9 (0.2 min) | pérdida 0.3499 | AUC val 0.7075
+[rus50_szg_multitarea] época 10 (0.2 min) | pérdida 0.2878 | AUC val 0.6989
+[rus50_szg_multitarea] MEJOR AUC validación 0.7243
+
+=== rus60_szg: 46,570 segmentos de entrenamiento | positivos 18,628 (40.0%) | negativos 27,942 ===
+[rus60_szg_v2] época  1 (0.2 min) | pérdida 0.5886 | AUC val 0.6877 <- mejor
+[rus60_szg_v2] época  2 (0.2 min) | pérdida 0.5192 | AUC val 0.6765
+[rus60_szg_v2] época  3 (0.2 min) | pérdida 0.4744 | AUC val 0.6954 <- mejor
+[rus60_szg_v2] época  4 (0.2 min) | pérdida 0.4362 | AUC val 0.7010 <- mejor
+[rus60_szg_v2] época  5 (0.2 min) | pérdida 0.4038 | AUC val 0.6978
+[rus60_szg_v2] época  6 (0.2 min) | pérdida 0.3710 | AUC val 0.7042 <- mejor
+[rus60_szg_v2] época  7 (0.2 min) | pérdida 0.3450 | AUC val 0.6992
+[rus60_szg_v2] época  8 (0.2 min) | pérdida 0.3163 | AUC val 0.7029
+[rus60_szg_v2] época  9 (0.3 min) | pérdida 0.2955 | AUC val 0.7070 <- mejor
+[rus60_szg_v2] época 10 (0.3 min) | pérdida 0.2720 | AUC val 0.7126 <- mejor
+[rus60_szg_v2] época 11 (0.3 min) | pérdida 0.2489 | AUC val 0.6938
+[rus60_szg_v2] época 12 (0.3 min) | pérdida 0.2286 | AUC val 0.7049
+[rus60_szg_v2] época 13 (0.2 min) | pérdida 0.2100 | AUC val 0.7164 <- mejor
+[rus60_szg_v2] época 14 (0.2 min) | pérdida 0.1898 | AUC val 0.7136
+[rus60_szg_v2] época 15 (0.2 min) | pérdida 0.1712 | AUC val 0.6948
+[rus60_szg_v2] MEJOR AUC validación 0.7164
+[rus60_szg_v3] época  1 (0.6 min) | pérdida 0.5871 | AUC val 0.6890 <- mejor
+[rus60_szg_v3] época  2 (0.6 min) | pérdida 0.5212 | AUC val 0.6712
+[rus60_szg_v3] época  3 (0.6 min) | pérdida 0.4819 | AUC val 0.6727
+[rus60_szg_v3] época  4 (0.6 min) | pérdida 0.4479 | AUC val 0.6897 <- mejor
+[rus60_szg_v3] época  5 (0.6 min) | pérdida 0.4186 | AUC val 0.6966 <- mejor
+[rus60_szg_v3] época  6 (0.6 min) | pérdida 0.3930 | AUC val 0.7109 <- mejor
+[rus60_szg_v3] época  7 (0.6 min) | pérdida 0.3670 | AUC val 0.7135 <- mejor
+[rus60_szg_v3] época  8 (0.6 min) | pérdida 0.3411 | AUC val 0.6992
+[rus60_szg_v3] época  9 (0.6 min) | pérdida 0.3183 | AUC val 0.7133
+[rus60_szg_v3] época 10 (0.6 min) | pérdida 0.2932 | AUC val 0.6721
+[rus60_szg_v3] época 11 (0.6 min) | pérdida 0.2380 | AUC val 0.6990
+[rus60_szg_v3] MEJOR AUC validación 0.7135
+[rus60_szg_multitarea] época  1 (0.3 min) | pérdida 0.6813 | AUC val 0.6904 <- mejor
+[rus60_szg_multitarea] época  2 (0.3 min) | pérdida 0.5992 | AUC val 0.7009 <- mejor
+[rus60_szg_multitarea] época  3 (0.3 min) | pérdida 0.5493 | AUC val 0.7023 <- mejor
+[rus60_szg_multitarea] época  4 (0.3 min) | pérdida 0.5073 | AUC val 0.7181 <- mejor
+[rus60_szg_multitarea] época  5 (0.3 min) | pérdida 0.4687 | AUC val 0.7059
+[rus60_szg_multitarea] época  6 (0.3 min) | pérdida 0.4356 | AUC val 0.7151
+[rus60_szg_multitarea] época  7 (0.3 min) | pérdida 0.4110 | AUC val 0.6808
+[rus60_szg_multitarea] época  8 (0.3 min) | pérdida 0.3433 | AUC val 0.6900
+[rus60_szg_multitarea] MEJOR AUC validación 0.7181
+
+=== rus70_szg: 62,093 segmentos de entrenamiento | positivos 18,628 (30.0%) | negativos 43,465 ===
+[rus70_szg_v2] época  1 (0.3 min) | pérdida 0.5209 | AUC val 0.6991 <- mejor
+[rus70_szg_v2] época  2 (0.4 min) | pérdida 0.4567 | AUC val 0.7031 <- mejor
+[rus70_szg_v2] época  3 (0.3 min) | pérdida 0.4138 | AUC val 0.7018
+[rus70_szg_v2] época  4 (0.3 min) | pérdida 0.3760 | AUC val 0.7060 <- mejor
+[rus70_szg_v2] época  5 (0.3 min) | pérdida 0.3439 | AUC val 0.7019
+[rus70_szg_v2] época  6 (0.3 min) | pérdida 0.3164 | AUC val 0.7005
+[rus70_szg_v2] época  7 (0.3 min) | pérdida 0.2928 | AUC val 0.7207 <- mejor
+[rus70_szg_v2] época  8 (0.3 min) | pérdida 0.2668 | AUC val 0.7057
+[rus70_szg_v2] época  9 (0.3 min) | pérdida 0.2494 | AUC val 0.7134
+[rus70_szg_v2] época 10 (0.3 min) | pérdida 0.2273 | AUC val 0.7134
+[rus70_szg_v2] época 11 (0.3 min) | pérdida 0.1700 | AUC val 0.7157
+[rus70_szg_v2] MEJOR AUC validación 0.7207
+[rus70_szg_v3] época  1 (0.8 min) | pérdida 0.5299 | AUC val 0.6897 <- mejor
+[rus70_szg_v3] época  2 (0.8 min) | pérdida 0.4619 | AUC val 0.7074 <- mejor
+[rus70_szg_v3] época  3 (0.8 min) | pérdida 0.4244 | AUC val 0.6993
+[rus70_szg_v3] época  4 (0.8 min) | pérdida 0.3918 | AUC val 0.7148 <- mejor
+[rus70_szg_v3] época  5 (0.8 min) | pérdida 0.3640 | AUC val 0.6948
+[rus70_szg_v3] época  6 (0.8 min) | pérdida 0.3357 | AUC val 0.6833
+[rus70_szg_v3] época  7 (0.8 min) | pérdida 0.3157 | AUC val 0.7107
+[rus70_szg_v3] época  8 (0.8 min) | pérdida 0.2616 | AUC val 0.7081
+[rus70_szg_v3] MEJOR AUC validación 0.7148
+[rus70_szg_multitarea] época  1 (0.4 min) | pérdida 0.6131 | AUC val 0.6939 <- mejor
+[rus70_szg_multitarea] época  2 (0.4 min) | pérdida 0.5395 | AUC val 0.6955 <- mejor
+[rus70_szg_multitarea] época  3 (0.3 min) | pérdida 0.4907 | AUC val 0.7163 <- mejor
+[rus70_szg_multitarea] época  4 (0.3 min) | pérdida 0.4487 | AUC val 0.7170 <- mejor
+[rus70_szg_multitarea] época  5 (0.3 min) | pérdida 0.4099 | AUC val 0.7202 <- mejor
+[rus70_szg_multitarea] época  6 (0.3 min) | pérdida 0.3811 | AUC val 0.6930
+[rus70_szg_multitarea] época  7 (0.3 min) | pérdida 0.3525 | AUC val 0.7140
+[rus70_szg_multitarea] época  8 (0.3 min) | pérdida 0.3254 | AUC val 0.7102
+[rus70_szg_multitarea] época  9 (0.3 min) | pérdida 0.2651 | AUC val 0.7002
+[rus70_szg_multitarea] MEJOR AUC validación 0.7202
+
+FIN. CalFree NO fue utilizado. El modelo actual de la web no se modificó.

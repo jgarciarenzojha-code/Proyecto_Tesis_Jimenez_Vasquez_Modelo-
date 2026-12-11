@@ -1,0 +1,17 @@
+==============================================================================
+PUNTO 51 - ENSEMBLE DE CADA CONFIGURACIÓN EN VALIDACIÓN
+==============================================================================
+   config  paso  roc_auc_val  ap_val  auc_val_v2  auc_val_v3  auc_val_multitarea
+ original     -       0.7388  0.2977         NaN         NaN                 NaN
+    rus50 paso3       0.7408  0.2794      0.7274      0.7220              0.7255
+    rus60 paso3       0.7244  0.2668      0.7074      0.7158              0.7132
+    rus70 paso3       0.7361  0.2852      0.7307      0.7129              0.7247
+rus50_szg paso4       0.7357  0.2858      0.7022      0.7070              0.7243
+rus60_szg paso4       0.7334  0.2880      0.7164      0.7135              0.7181
+rus70_szg paso4       0.7321  0.2727      0.7207      0.7148              0.7202
+
+Elegidas SOLO con validación (mayor ROC-AUC): {'paso3': 'rus50', 'paso4': 'rus50_szg'}
+paso3: rus50 → probabilidades de CalFree guardadas (AUC CalFree 0.6620)
+paso4: rus50_szg → probabilidades de CalFree guardadas (AUC CalFree 0.6481)
+
+El modelo original y sus resultados no se modificaron.

@@ -1,0 +1,20 @@
+{
+  "auc_val_redes_nuevas": {
+    "semilla43_v2": 0.7158479124396682,
+    "semilla43_v3": 0.717355529568521,
+    "semilla43_multitarea": 0.7343853488647646,
+    "semilla44_v2": 0.7174613229573314,
+    "semilla44_v3": 0.7240729676363667,
+    "semilla44_multitarea": 0.7181164154191501
+  },
+  "ensemble3_original": {
+    "auc_val": 0.7387622296671617,
+    "auc_calfree": 0.6945946794977749
+  },
+  "ensemble9": {
+    "auc_val": 0.7500139523382006,
+    "ap_val": 0.3077506448199554,
+    "auc_calfree": 0.676115059031328,
+    "ap_calfree": 0.2296882921772448
+  }
+}
